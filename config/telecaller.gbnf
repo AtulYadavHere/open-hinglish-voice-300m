@@ -1,0 +1,13 @@
+# UBVY Voice Commercial Telecaller GBNF Grammar for llama.cpp
+# Generated dynamically from data_factory.common (TONES, ACTIONS, STAGES).
+# Constrains model output to: [TONE: <tone>] <Devanagari Hindi + Latin English> [ACTION: <action>]
+# Blocks newlines, emojis, markdown symbols, and bracket injection inside spoken text.
+
+root ::= tone " " spoken " " action
+
+tone ::= "[TONE: warm]" | "[TONE: neutral]" | "[TONE: apologetic]" | "[TONE: brisk]" | "[TONE: reassuring]" | "[TONE: firm_but_polite]"
+
+action ::= "[ACTION: CONTINUE]" | "[ACTION: SEND_WA]" | "[ACTION: CALLBACK_AM]" | "[ACTION: CALLBACK_PM]" | "[ACTION: MARK_INTERESTED]" | "[ACTION: BOOK_DEMO]" | "[ACTION: DNC]" | "[ACTION: WRONG_NUM]" | "[ACTION: HANGUP]" | "[ACTION: ESCALATE_HUMAN]"
+
+spoken ::= spoken-char spoken-char+
+spoken-char ::= [\u0900-\u097FA-Za-z0-9 ,.?!'":;&/()%+\-\u20B9]

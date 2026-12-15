@@ -1,0 +1,62 @@
+# Secrets & local env
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Model weights, audio & binary artifacts (download via scripts/download_models.sh)
+*.gguf
+*.onnx
+*.safetensors
+*.cact
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.wav
+*.mp3
+*.flac
+*.zip
+*.tar.gz
+models/
+artifacts/
+
+# Private customer / call / DB files
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.jsonl
+data/
+
+# Compiled shared libraries & Android build outputs
+*.so
+*.a
+*.dylib
+*.dll
+*.o
+*.apk
+*.aab
+build/
+.gradle/
+.cxx/
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+third_party/
+
+# Python / OS / IDE caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.idea/
+*.iml

@@ -1,0 +1,31 @@
+{
+  "pack_id": "local_shop_demo",
+  "business_type": "retail",
+  "business_name": "Apna Kirana Demo",
+  "vertical": "local shop billing and WhatsApp receipts",
+  "held_out": false,
+  "region_default": "pan-India demo",
+  "agent_names": [
+    "Neha",
+    "Priya",
+    "Siddharth",
+    "Aditya"
+  ],
+  "slots": {
+    "price_per_month_inr": "999 per month for 1 counter device",
+    "price_annual_inr": "9990 per year with 2 months free",
+    "setup_fee_inr": "0 zero setup fee",
+    "demo": "free 15 minute walkthrough on sample items",
+    "service_area": "pan-India, support 10:00 to 19:00 IST"
+  },
+  "approved_claims": [
+    "Free 15 minute demo on sample bills",
+    "WhatsApp receipt sharing supported",
+    "Support 10:00 to 19:00 IST"
+  ],
+  "forbidden_claims": [
+    "Do not claim free lifetime hardware",
+    "Do not claim NABL accreditation or government certification"
+  ],
+  "callback_window": "10:00-19:00 IST"
+}

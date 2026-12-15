@@ -1,0 +1,23 @@
+{
+  "pack_id": "openvoice_support_demo",
+  "business_type": "assistant",
+  "business_name": "OpenVoice Support Desk",
+  "vertical": "offline Hindi/Hinglish voice assistant helpdesk",
+  "held_out": false,
+  "region_default": "pan-India",
+  "agent_names": [
+    "Neha",
+    "Aditya"
+  ],
+  "slots": {
+    "price_per_month_inr": "0 free open-source edition",
+    "support_hours": "10:00 to 19:00 IST"
+  },
+  "approved_claims": [
+    "Runs offline on-device without internet calls"
+  ],
+  "forbidden_claims": [
+    "Do not claim cloud SLA guarantees"
+  ],
+  "callback_window": "10:00-19:00 IST"
+}
